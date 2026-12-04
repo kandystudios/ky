@@ -69,6 +69,36 @@ Kurallar (mağaza metinleriyle aynı): MatchMind anlatılırken "memory"
 kelimesi kullanılmaz (tescilli marka); oyunun hafızayı veya beyni
 geliştirdiği söylenmez.
 
+## Kanal fragmanı
+
+Dosya: `channel_trailer_1080p.mp4` (1920×1080, 30 sn, sesli). Abone olmayanlara
+kanal ana sayfasında oynar (Özelleştir → Düzen → Abone olmayan izleyiciler
+için kanal fragmanı).
+
+Konu tek bir oyun değil, stüdyonun ne yaptığı: logodaki kedi (aynı tarzda
+çizilmiş, yürüyen hâliyle) oyunları
+kovalıyor. Sırası: logo girişi → "WE MAKE GAMES!" → Puzzle (MatchMind, Out now)
+→ Dice & Board (Nori's Dice Journey, Coming soon) → Strategy (Turnwise,
+Coming soon) → "Easy to pick up. Hard to put down." → abone ol çağrısı ve site
+adresi. Efekt sesleri ve müzik kodla üretildi (telifsiz); müzik istenirse
+YouTube Ses Kitaplığı'ndan bir parçayla değiştirilebilir.
+
+- **Yayında (4 Aralık 2026):** https://youtu.be/NvwXbr_3Jtw (herkese açık,
+  çocuklara özel değil). Ana Sayfa sekmesi açıldı ve en üste "Abone olmayan
+  kişiler için kanal fragmanı" olarak eklendi.
+- **Başlık:** `K&Y Studios — We make games! 🐾`
+- **Açıklama:**
+
+```
+K&Y Studios is an independent studio making mobile games for iOS and Android: puzzle, dice & board and strategy games that are easy to pick up and hard to put down.
+
+MatchMind is out now on the App Store: https://apps.apple.com/app/id6803246135
+Nori's Dice Journey and Turnwise are coming soon.
+
+Website: https://kandystudios.github.io/ky/
+Subscribe and join the chase!
+```
+
 ## İlk video (Shorts)
 
 Dosya: MatchMind reposunda `fastlane/app_previews/iPhone69_preview.mp4` (886×1920, 27 sn, dikey →
