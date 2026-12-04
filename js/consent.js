@@ -112,6 +112,7 @@
     if (el.matches(".footer__ck")) return track("footer_click", { link_text: "cookie_settings" });
     if (href.startsWith("mailto:")) return track(PAGE_PROJECT ? `${PREFIX(PAGE_PROJECT)}_email_click` : "email_click", { location: loc });
     if (url && /linkedin\.com$/i.test(url.hostname.replace(/^www\./, ""))) return track("social_click", { network: "linkedin", location: loc });
+    if (url && /(^|\.)youtube\.com$/i.test(url.hostname)) return track("social_click", { network: "youtube", location: loc });
     if (el.matches("a.card")) return track(`${PREFIX(slugFrom(href))}_card_click`, { project: slugFrom(href), location: loc });
     if (el.matches(".legal-card") || (url && /\/(privacy|terms|support)\/$/.test(url.pathname))) {
       const m = url ? url.pathname.match(/\/(privacy|terms|support)\/$/) : null;
