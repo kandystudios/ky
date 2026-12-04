@@ -87,25 +87,6 @@
         )
         .join("")
     );
-    const bar = document.querySelector(".cards-bar");
-    if (bar) {
-      const [prev, next] = bar.querySelectorAll(".cards-nav");
-      const update = () => {
-        const max = cards.scrollWidth - cards.clientWidth;
-        bar.hidden = max <= 2;
-        prev.disabled = cards.scrollLeft <= 2;
-        next.disabled = cards.scrollLeft >= max - 2;
-      };
-      bar.querySelectorAll(".cards-nav").forEach((b) =>
-        b.addEventListener("click", () => {
-          const step = cards.querySelector(".card")?.getBoundingClientRect().width || cards.clientWidth;
-          cards.scrollBy({ left: Number(b.dataset.dir) * (step + 24), behavior: "smooth" });
-        })
-      );
-      cards.addEventListener("scroll", update, { passive: true });
-      window.addEventListener("resize", update);
-      update();
-    }
     const live = document.querySelector("[data-count-projects]");
     if (live) live.dataset.count = projects.filter((p) => p.status !== "soon").length;
   }
@@ -160,7 +141,7 @@
             appLinks("privacy"),
           ]],
           [{ tr: "Dış bağlantılar", en: "External links", ru: "Внешние ссылки" }, [
-            { tr: "Site, LinkedIn, App Store ve Google Play gibi başka sitelere bağlantılar içerir. Bu sitelerin kendi gizlilik politikaları geçerlidir.", en: "The site links to other websites such as LinkedIn, the App Store and Google Play. Their own privacy policies apply.", ru: "Сайт содержит ссылки на другие ресурсы, например LinkedIn, App Store и Google Play. На них действуют их собственные политики конфиденциальности." },
+            { tr: "Site, LinkedIn, YouTube, App Store ve Google Play gibi başka sitelere bağlantılar içerir. Bu sitelerin kendi gizlilik politikaları geçerlidir.", en: "The site links to other websites such as LinkedIn, YouTube, the App Store and Google Play. Their own privacy policies apply.", ru: "Сайт содержит ссылки на другие ресурсы, например LinkedIn, YouTube, App Store и Google Play. На них действуют их собственные политики конфиденциальности." },
           ]],
           [{ tr: "Haklarınız", en: "Your rights", ru: "Ваши права" }, [
             { tr: "KVKK, GDPR ve benzeri düzenlemeler kapsamında kişisel verilerinize erişme, bunları düzeltme veya silme haklarınızı kullanmak için {email} adresine yazın.", en: "To exercise your rights to access, correct or delete your personal data under KVKK, the GDPR or similar laws, email us at {email}.", ru: "Чтобы воспользоваться правом на доступ, исправление или удаление персональных данных согласно KVKK, GDPR или аналогичным законам, напишите нам на {email}." },
