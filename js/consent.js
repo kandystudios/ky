@@ -114,6 +114,7 @@
     if (url && /linkedin\.com$/i.test(url.hostname.replace(/^www\./, ""))) return track("social_click", { network: "linkedin", location: loc });
     if (url && /(^|\.)youtube\.com$/i.test(url.hostname)) return track("social_click", { network: "youtube", location: loc });
     if (url && /(^|\.)instagram\.com$/i.test(url.hostname)) return track("social_click", { network: "instagram", location: loc });
+    if (url && /(^|\.)tiktok\.com$/i.test(url.hostname)) return track("social_click", { network: "tiktok", location: loc });
     if (el.matches("a.card")) return track(`${PREFIX(slugFrom(href))}_card_click`, { project: slugFrom(href), location: loc });
     if (el.matches(".legal-card") || (url && /\/(privacy|terms|support)\/$/.test(url.pathname))) {
       const m = url ? url.pathname.match(/\/(privacy|terms|support)\/$/) : null;
