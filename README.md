@@ -16,6 +16,8 @@ css/style.css     Renkler, tipografi, animasyonlar, responsive kurallar
 js/main.js        Preloader, menü, scroll animasyonları, TR/EN dil, mouse efektleri
 assets/           Logo (beyaz/koyu, şeffaf), favicon, sosyal medya kapak görseli
 brand/youtube/    YouTube kanalı (@kystudiosgames) görselleri, açıklamalar ve 20 dil çevirisi
+brand/instagram/  Instagram hesabı (@kystudiosgame) bilgileri ve biyografi
+brand/tiktok/     TikTok hesabı (@kystudiosgame) bilgileri
 ```
 
 ## Düzenleme ipuçları
@@ -74,7 +76,7 @@ Yeni bir proje eklediğinde olaylar kendiliğinden o projenin adıyla oluşur.
 | `matchmind_faq_open` | MatchMind SSS sorusu açıldı |
 | `turnwise_…` | Aynı olaylar Turnwise için |
 
-**Site geneli olaylar:** `email_click`, `social_click` (LinkedIn, YouTube; `network` parametresiyle), `cta_click`, `nav_click`, `footer_click`,
+**Site geneli olaylar:** `email_click`, `social_click` (LinkedIn, YouTube, Instagram, TikTok; `network` parametresiyle), `cta_click`, `nav_click`, `footer_click`,
 `language_change`, `menu_toggle`, `site_privacy_click`, `site_terms_click`, `outbound_click`, `internal_click`.
 
 Tüm olaylarda `page_type` ve `location`; proje olaylarında `project` parametresi de gelir.
