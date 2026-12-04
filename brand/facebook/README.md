@@ -36,7 +36,28 @@ Indie studio making mobile games and apps for iOS and Android 🐾 Puzzle · Dic
 Kurallar (mağaza metinleriyle aynı): MatchMind anlatılırken "memory"
 kelimesi kullanılmaz; oyunun hafızayı veya beyni geliştirdiği söylenmez.
 
-## İlk paylaşım fikirleri
+## İlk gönderi (Featured'a sabitli)
 
-1. Kanal fragmanı (`../youtube/channel_trailer_1080p.mp4`) + site bağlantısı; sabitlenmiş gönderi.
-2. Instagram Reels'leri, bağlantı sayesinde Instagram'dan paylaşırken "Facebook'ta da paylaş" ile.
+Video: `../youtube/channel_trailer_1080p.mp4` (yatay, 30 sn). Facebook videoları artık
+reel olarak paylaşıyor.
+
+- **Yayında (5 Aralık 2026):** https://www.facebook.com/reel/1523809746294148/
+- **Başlık:** `K&Y Studios — We make games! 🐾`
+- Paylaşımdan sonra çıkan "Call Now" düğmesi önerisi reddedildi (telefon yok).
+
+```
+Meet K&Y Studios 🐾 We're an indie studio making mobile games that are easy to pick up and hard to put down.
+
+🧩 MatchMind: out now on the App Store
+🎲 Nori's Dice Journey: coming soon
+🔩 Turnwise: coming soon
+
+MatchMind: https://apps.apple.com/app/id6803246135
+Website: https://kandystudios.github.io/ky/
+
+#indiegame #mobilegames #gamedev
+```
+
+## Paylaşım fikirleri
+
+1. Instagram Reels'leri: hesaplar bağlı olduğu için Instagram'dan paylaşırken "Facebook'ta da paylaş" seçilebilir.
