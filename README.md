@@ -19,7 +19,7 @@ brand/youtube/    YouTube kanalı (@kystudiosgames) görselleri, açıklamalar v
 brand/instagram/  Instagram hesabı (@kystudiosgame) bilgileri ve biyografi
 brand/tiktok/     TikTok hesabı (@kystudiosgame) bilgileri
 brand/x/          X hesabı (@kystudiosgame) bilgileri, profil resmi ve kapak
-brand/facebook/   Facebook sayfası için profil resmi ve kapak (sayfa henüz açılmadı)
+brand/facebook/   Facebook sayfası (facebook.com/kystudiosgame) bilgileri, profil resmi ve kapak
 ```
 
 ## Düzenleme ipuçları
@@ -78,7 +78,7 @@ Yeni bir proje eklediğinde olaylar kendiliğinden o projenin adıyla oluşur.
 | `matchmind_faq_open` | MatchMind SSS sorusu açıldı |
 | `turnwise_…` | Aynı olaylar Turnwise için |
 
-**Site geneli olaylar:** `email_click`, `social_click` (LinkedIn, YouTube, Instagram, TikTok; `network` parametresiyle), `cta_click`, `nav_click`, `footer_click`,
+**Site geneli olaylar:** `email_click`, `social_click` (LinkedIn, YouTube, Instagram, TikTok, X, Facebook; `network` parametresiyle), `cta_click`, `nav_click`, `footer_click`,
 `language_change`, `menu_toggle`, `site_privacy_click`, `site_terms_click`, `outbound_click`, `internal_click`.
 
 Tüm olaylarda `page_type` ve `location`; proje olaylarında `project` parametresi de gelir.
