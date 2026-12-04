@@ -18,6 +18,8 @@ assets/           Logo (beyaz/koyu, şeffaf), favicon, sosyal medya kapak görse
 brand/youtube/    YouTube kanalı (@kystudiosgames) görselleri, açıklamalar ve 20 dil çevirisi
 brand/instagram/  Instagram hesabı (@kystudiosgame) bilgileri ve biyografi
 brand/tiktok/     TikTok hesabı (@kystudiosgame) bilgileri
+brand/x/          X hesabı (@kystudiosgame) bilgileri, profil resmi ve kapak
+brand/facebook/   Facebook sayfası için profil resmi ve kapak (sayfa henüz açılmadı)
 ```
 
 ## Düzenleme ipuçları
