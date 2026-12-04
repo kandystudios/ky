@@ -99,6 +99,16 @@ Website: https://kandystudios.github.io/ky/
 Subscribe and join the chase!
 ```
 
+## Fragmanın Shorts hâli
+
+Dosya: `shorts_trailer_1080x1920.mp4` (1080×1920, 30 sn, sesli). Instagram Reels
+sürümüyle aynı; sondaki çağrı "SUBSCRIBE & JOIN THE CHASE" ve `@kystudiosgames`.
+
+- **Yayında (4 Aralık 2026):** https://youtube.com/shorts/0edPaY2H8DI (herkese açık,
+  çocuklara özel değil)
+- **Başlık:** `The cat chases our games! 🐾 K&Y Studios #shorts`
+- **Açıklama:** kanal fragmanının açıklaması + `#shorts #indiegame #mobilegames #gamedev`
+
 ## İlk video (Shorts)
 
 Dosya: MatchMind reposunda `fastlane/app_previews/iPhone69_preview.mp4` (886×1920, 27 sn, dikey →
