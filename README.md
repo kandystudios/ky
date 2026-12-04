@@ -15,6 +15,7 @@ index.html        Tüm sayfa içeriği
 css/style.css     Renkler, tipografi, animasyonlar, responsive kurallar
 js/main.js        Preloader, menü, scroll animasyonları, TR/EN dil, mouse efektleri
 assets/           Logo (beyaz/koyu, şeffaf), favicon, sosyal medya kapak görseli
+brand/youtube/    YouTube kanalı (@kystudiosgames) görselleri, açıklamalar ve 20 dil çevirisi
 ```
 
 ## Düzenleme ipuçları
