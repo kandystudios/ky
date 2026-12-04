@@ -8,8 +8,12 @@ YouTube ve Instagram ile aynı marka: koyu zemin, beyaz kedi "KY" logosu, altın
 - **Ad:** K&Y Studios
 - **E-posta:** studios.kyras@gmail.com (sitedeki adres)
 - **Profil resmi:** `../youtube/profile_800x800.png`
-- **Hesap türü:** İşletme hesabı (uygulamada Ayarlar → Hesap → İşletme hesabına geç),
-  kategori "Oyunlar" / "Games"
+- **Hesap türü:** Kişisel hesap. İşletme hesabına geçiş açık adres istediği için
+  yapılmadı (5 Aralık 2026). Bu yüzden bio'da web sitesi bağlantısı 1000 takipçide
+  açılacak; o zamana kadar site video açıklamalarında anılır. İşletme hesabına
+  geçilirse kısıtlı sektör sorusunda "Not applicable", kategori "Games" seçilir.
+- **1000 takipçiye ulaşınca:** uygulamada Profili düzenle → Website →
+  `https://kandystudios.github.io/ky/`
 
 Şifre ve doğrulama kodu bu repoya yazılmaz.
 
