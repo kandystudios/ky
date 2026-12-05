@@ -18,7 +18,7 @@ K&Y Studios — независимая студия, которая создаё
 
 Здесь вы найдёте видео с игровым процессом, закулисье и новости о том, над чем мы работаем.
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 Сайт: https://kandystudios.github.io/ky/
 Контакты: studios.kyras@gmail.com
 ```
@@ -34,7 +34,7 @@ Unser erstes Spiel, MatchMind, ist jetzt im App Store: jeden Tag eine neue Tägl
 
 Hier findest du Gameplay-Clips, Blicke hinter die Kulissen und Neuigkeiten zu unseren nächsten Projekten.
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 Website: https://kandystudios.github.io/ky/
 Kontakt: studios.kyras@gmail.com
 ```
@@ -50,7 +50,7 @@ Notre premier jeu, MatchMind, est disponible sur l'App Store : un nouveau Défi 
 
 Retrouvez ici des extraits de gameplay, des coulisses et des nouvelles de nos prochains projets.
 
-MatchMind : https://apps.apple.com/app/id6803246135
+MatchMind : https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 Site web : https://kandystudios.github.io/ky/
 Contact : studios.kyras@gmail.com
 ```
@@ -66,7 +66,7 @@ Nuestro primer juego, MatchMind, ya está en la App Store: un nuevo Desafío dia
 
 Aquí encontrarás clips de juego, detrás de cámaras y novedades sobre lo que estamos creando.
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 Web: https://kandystudios.github.io/ky/
 Contacto: studios.kyras@gmail.com
 ```
@@ -82,7 +82,7 @@ Nosso primeiro jogo, MatchMind, já está na App Store: um novo Desafio Diário 
 
 Aqui você encontra vídeos de gameplay, bastidores e novidades sobre o que estamos criando.
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 Site: https://kandystudios.github.io/ky/
 Contato: studios.kyras@gmail.com
 ```
@@ -98,7 +98,7 @@ Il nostro primo gioco, MatchMind, è disponibile sull'App Store: una nuova Sfida
 
 Qui troverai clip di gioco, dietro le quinte e novità su ciò a cui stiamo lavorando.
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 Sito web: https://kandystudios.github.io/ky/
 Contatti: studios.kyras@gmail.com
 ```
@@ -114,7 +114,7 @@ K&Y Studiosは、iOSとAndroid向けのモバイルゲームとアプリを作�
 
 このチャンネルでは、プレイ動画や制作の舞台裏、新作のお知らせをお届けします。
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 ウェブサイト: https://kandystudios.github.io/ky/
 お問い合わせ: studios.kyras@gmail.com
 ```
@@ -130,7 +130,7 @@ K&Y Studios는 iOS와 Android용 모바일 게임과 앱을 만드는 인디 스
 
 이 채널에서는 게임플레이 영상, 제작 비하인드, 새 프로젝트 소식을 만나보세요.
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 웹사이트: https://kandystudios.github.io/ky/
 문의: studios.kyras@gmail.com
 ```
@@ -146,7 +146,7 @@ K&Y Studios 是一家独立工作室，为 iOS 和 Android 开发手机游戏和
 
 在这里你可以看到游戏视频、幕后花絮以及我们新项目的消息。
 
-MatchMind：https://apps.apple.com/app/id6803246135
+MatchMind：https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 网站：https://kandystudios.github.io/ky/
 联系：studios.kyras@gmail.com
 ```
@@ -162,7 +162,7 @@ K&Y Studios 是一間獨立工作室，為 iOS 和 Android 開發手機遊戲與
 
 在這裡你可以看到遊戲影片、幕後花絮，以及我們新專案的消息。
 
-MatchMind：https://apps.apple.com/app/id6803246135
+MatchMind：https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 網站：https://kandystudios.github.io/ky/
 聯絡：studios.kyras@gmail.com
 ```
@@ -178,7 +178,7 @@ K&Y Studios استوديو مستقل يصنع ألعابًا وتطبيقات �
 
 ستجد هنا مقاطع من اللعب، ولمحات من وراء الكواليس، وأخبار مشاريعنا القادمة.
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 الموقع: https://kandystudios.github.io/ky/
 للتواصل: studios.kyras@gmail.com
 ```
@@ -194,7 +194,7 @@ Game pertama kami, MatchMind, sudah tersedia di App Store: Tantangan Harian baru
 
 Di sini kamu akan menemukan klip gameplay, cerita di balik layar, dan kabar tentang proyek kami berikutnya.
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 Situs web: https://kandystudios.github.io/ky/
 Kontak: studios.kyras@gmail.com
 ```
@@ -210,7 +210,7 @@ Game đầu tiên của chúng tôi, MatchMind, đã có trên App Store: Thử 
 
 Tại đây bạn sẽ tìm thấy video gameplay, hậu trường và tin tức về những dự án tiếp theo của chúng tôi.
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 Website: https://kandystudios.github.io/ky/
 Liên hệ: studios.kyras@gmail.com
 ```
@@ -226,7 +226,7 @@ K&Y Studios एक स्वतंत्र स्टूडियो है ज�
 
 यहाँ आपको गेमप्ले क्लिप, पर्दे के पीछे की झलक और हमारे अगले प्रोजेक्ट्स की खबरें मिलेंगी।
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 वेबसाइट: https://kandystudios.github.io/ky/
 संपर्क: studios.kyras@gmail.com
 ```
@@ -242,7 +242,7 @@ Nasza pierwsza gra, MatchMind, jest już w App Store: codziennie nowe Wyzwanie d
 
 Znajdziesz tu filmy z rozgrywki, kulisy powstawania gier i wieści o naszych kolejnych projektach.
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 Strona: https://kandystudios.github.io/ky/
 Kontakt: studios.kyras@gmail.com
 ```
@@ -258,7 +258,7 @@ Onze eerste game, MatchMind, is nu te vinden in de App Store: elke dag een nieuw
 
 Hier vind je gameplayclips, kijkjes achter de schermen en nieuws over waar we aan werken.
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 Website: https://kandystudios.github.io/ky/
 Contact: studios.kyras@gmail.com
 ```
@@ -274,7 +274,7 @@ K&Y Studios — незалежна студія, що створює мобіл�
 
 Тут ви знайдете відео з ігровим процесом, закулісся та новини про наші наступні проєкти.
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 Сайт: https://kandystudios.github.io/ky/
 Контакти: studios.kyras@gmail.com
 ```
@@ -290,7 +290,7 @@ K&Y Studios เป็นสตูดิโออิสระที่สร้�
 
 ที่นี่คุณจะได้พบคลิปเกมเพลย์ เบื้องหลังการสร้าง และข่าวสารโปรเจกต์ใหม่ของเรา
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 เว็บไซต์: https://kandystudios.github.io/ky/
 ติดต่อ: studios.kyras@gmail.com
 ```

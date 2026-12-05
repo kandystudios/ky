@@ -20,6 +20,7 @@ brand/instagram/  Instagram hesabı (@kystudiosgame) bilgileri ve biyografi
 brand/tiktok/     TikTok hesabı (@kystudiosgame) bilgileri
 brand/x/          X hesabı (@kystudiosgame) bilgileri, profil resmi ve kapak
 brand/facebook/   Facebook sayfası (facebook.com/kystudiosgame) bilgileri, profil resmi ve kapak
+brand/kampanya_linkleri.md  MatchMind App Store kampanya bağlantıları (platform başına ct=)
 ```
 
 ## Düzenleme ipuçları

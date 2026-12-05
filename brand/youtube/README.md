@@ -27,11 +27,10 @@ Kaynak: bu repodaki `assets/logo-white.png` ve `assets/og-cover.jpg`.
 - **Bağlantılar (Özelleştir → Temel bilgiler → Bağlantılar):**
   - Website: https://kandystudios.github.io/ky/
   - LinkedIn: https://www.linkedin.com/company/ky-studios/
-  - MatchMind (App Store): https://apps.apple.com/app/id6803246135
+  - MatchMind (App Store): https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 
-> Video açıklamalarında mümkünse App Store Connect → App Analytics →
-> Campaigns'ten `ct=youtube` etiketli kampanya linki kullan; YouTube'dan gelen
-> indirmeler ayrı görünür. Link oluşturulana kadar yukarıdaki düz link kullanılır.
+> App Store bağlantıları `ct=youtube` kampanya bağlantısıdır; YouTube'dan gelen
+> indirmeler App Store Connect'te ayrı görünür (bkz. `../kampanya_linkleri.md`).
 
 ### Kanal açıklaması — English (varsayılan)
 
@@ -44,7 +43,7 @@ Our first game, MatchMind, is out now on the App Store: a new Daily Challenge ev
 
 Here you'll find gameplay clips, behind-the-scenes looks and news about what we're building next.
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 Website: https://kandystudios.github.io/ky/
 Contact: studios.kyras@gmail.com
 ```
@@ -60,7 +59,7 @@ Kolay başlanan, bırakması zor, özenle hazırlanmış küçük oyunlar yapıy
 
 Burada oyun videoları, perde arkası ve üzerinde çalıştığımız yeni projelerden haberler bulacaksın.
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 Web sitesi: https://kandystudios.github.io/ky/
 İletişim: studios.kyras@gmail.com
 ```
@@ -92,7 +91,7 @@ YouTube Ses Kitaplığı'ndan bir parçayla değiştirilebilir.
 ```
 K&Y Studios is an independent studio making mobile games for iOS and Android: puzzle, dice & board and strategy games that are easy to pick up and hard to put down.
 
-MatchMind is out now on the App Store: https://apps.apple.com/app/id6803246135
+MatchMind is out now on the App Store: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 Nori's Dice Journey and Turnwise are coming soon.
 
 Website: https://kandystudios.github.io/ky/
@@ -120,7 +119,7 @@ Shorts olarak yüklenir).
 
 ```
 Flip, remember, match. A new Daily Challenge every day.
-Download Match Mind on the App Store: https://apps.apple.com/app/id6803246135
+Download Match Mind on the App Store: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
 
 #puzzle #cardgame #iphonegames #matchmind
 ```
