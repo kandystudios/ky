@@ -124,10 +124,41 @@ Download Match Mind on the App Store: https://apps.apple.com/app/apple-store/id6
 #puzzle #cardgame #iphonegames #matchmind
 ```
 
+## Günlük Bulmaca Shorts'u
+
+Dosya: `shorts_daily_challenge_1080x1920.mp4` (1080×1920, 16 sn, sesli). 5 Aralık 2026'nın
+Günlük Bulmacası (Patterns, 8 çift) simülatörde kaydedildi ve 8 hamlede, hiç hata
+yapmadan çözüldü. Bekleme anları kesildi; oyun ekranı gerçek kayıttır.
+
+Akış: logodaki kedi koşarak girer, "TODAY'S DAILY PUZZLE · same board for everyone"
+→ kedi telefonun üstüne zıplar → "MEMORIZE! 3·2·1" → "GO!" ve çift sayacı (kedi her
+çiftte zıplar) → "8 MOVES · 0 MISSES!" ve konfeti, kedi ekranın önünden atlarken
+cama pati izi bırakır → MatchMind ikonu, "YOUR TURN! Can you solve it in 8 moves?",
+"FREE ON THE APP STORE" düğmesi (kedi üstüne oturur), "A new puzzle every day".
+Efekt sesleri ve müzik kodla üretildi (telifsiz).
+
+- **Yayında (5 Aralık 2026):** https://youtube.com/shorts/T8MprViIuS4 (herkese açık,
+  çocuklara özel değil). Açıklamadaki bağlantı, kanal telefonla doğrulanana kadar tıklanamaz.
+- **Aynı video diğer hesaplarda (5 Aralık 2026):**
+  - Instagram Reels: https://www.instagram.com/kystudiosgame/reel/Dgk5IVDuq8b/ (bağlantı yok, "Link in bio")
+  - TikTok: https://www.tiktok.com/@kystudiosgame/video/7715884738841513222 (bağlantı yok)
+  - X: https://x.com/kystudiosgame/status/2129278562087653651 (`ct=x`)
+  - Facebook Reel: https://www.facebook.com/reel/2374128733352446/ (`ct=facebook`)
+- **Başlık (EN):** `Can you solve today's puzzle in 8 moves? 🐾 MatchMind #shorts`
+- **Başlık (TR, çeviri olarak):** `Bugünün bulmacasını 8 hamlede çözebilir misin? 🐾 MatchMind #shorts`
+- **Açıklama:**
+
+```
+Today's Daily Challenge: same board for everyone. 8 pairs, 8 moves, zero misses. Your turn! 🐾
+A new puzzle every day in MatchMind, free on the App Store: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=youtube&mt=8
+
+#shorts #puzzle #puzzlegame #cardgame #dailychallenge #iphonegames #matchmind
+```
+
 ## Sonraki Shorts fikirleri
 
 1. "10 saniyede ezberle": ezberleme süresi gösterilir, sonra kartlar kapanır; izleyiciye "kaçını hatırladın?" diye sorulur.
-2. Bugünün Günlük Bulmacası: aynı tahtayı herkes oynar; videoda en az hamleyle çözüm.
+2. ~~Bugünün Günlük Bulmacası~~ (yapıldı: `shorts_daily_challenge_1080x1920.mp4`). Her gün yeni tahta olduğu için tekrar edilebilir.
 3. "3 yıldızla geçebilir misin?": zor bölümlerden (7, 12, 15) biri.
 4. Dünyalar: Meyve, Hayvanlar, Simgeler, Desenler tanıtımı.
 5. Benzerler ve Karıştırma: özel kuralların kısa gösterimi.

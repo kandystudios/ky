@@ -40,3 +40,8 @@ The cat chases our games! 🐾 We're K&Y Studios, an indie studio making mobile 
   birkaç saniye "Content under review / Only me" görünür, inceleme bitince "Everyone" olur.
 - Not: Açıklama alanına JavaScript ile metin yapıştırmak TikTok Studio sayfasını
   çökertiyor; açıklama klavyeyle yazılmalı.
+
+## Günlük Bulmaca videosu (5 Aralık 2026)
+
+Video: `../youtube/shorts_daily_challenge_1080x1920.mp4` (16 sn). https://www.tiktok.com/@kystudiosgame/video/7715884738841513222
+Kapak "MEMORIZE!" karesi. Otomatik içerik kontrolü önerisi açılmadı (hesap ayarı).

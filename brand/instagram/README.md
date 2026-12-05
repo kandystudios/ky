@@ -58,3 +58,8 @@ Follow and join the chase! Links in bio 👆
 
 1. MatchMind App Store önizleme videosu (`fastlane/app_previews/iPhone69_preview.mp4`, zaten dikey) Reels olarak.
 2. Logo + "Games & Apps · Made with curiosity" tanıtım gönderisi.
+
+## Günlük Bulmaca Reels'i (5 Aralık 2026)
+
+Video: `../youtube/shorts_daily_challenge_1080x1920.mp4` (16 sn). https://www.instagram.com/kystudiosgame/reel/Dgk5IVDuq8b/
+Kırpma "Original" seçildi; kapak "MEMORIZE!" karesi. Facebook'ta ayrıca paylaşıldığı için Instagram'dan Facebook'a paylaşılmadı.
