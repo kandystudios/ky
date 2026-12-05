@@ -107,14 +107,14 @@ window.KY_PROJECTS = [
     // ⚠️ GİZLİLİK AYARLARI — Play Console "Veri güvenliği" ve App Store "App Privacy" beyanıyla aynı olmalı.
     privacy: {
       ads: true,                  // Google AdMob, yalnızca isteğe bağlı ödüllü videolar (UMP onay penceresi var)
-      analytics: false,           // Analitik SDK'sı yok
+      analytics: true,            // Google Analytics for Firebase: oyun olayları (bölüm, öğretici, hızlı oyun), kişisel veri yok
       crashReports: false,        // Crashlytics vb. yok
       purchases: true,            // Google Play / App Store uygulama içi satın alma
       account: false,             // Hesap yok, ilerleme cihazda (JSON)
       gameCenter: false,
       notifications: true,        // İsteğe bağlı yerel hatırlatma (canlar doldu)
     },
-    updated: "2026-11-28",
+    updated: "2026-12-06",
     tags: { tr: ["Zar", "Masa oyunu"], en: ["Dice", "Board"], ru: ["Кости", "Настольная"] },
     tagline: {
       tr: "Zar at, bankala, Nori ile şehir şehir gez.",
