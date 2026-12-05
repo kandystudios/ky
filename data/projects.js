@@ -19,7 +19,7 @@ window.KY_PROJECTS = [
     status: "live",               // "live" (yayında) | "soon" (yakında)
     platforms: ["ios", "android"], // "ios" | "android" | "web"  (store linki boşsa "Yakında" görünür)
     stores: {
-      appStore: "https://apps.apple.com/tr/app/matchmind-matching-card-game/id6803246135",
+      appStore: "https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=website&mt=8",
       googlePlay: "",             // Play Store linki gelince buraya yapıştır
       web: "",
     },

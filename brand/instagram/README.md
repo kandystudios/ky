@@ -15,7 +15,7 @@ YouTube kanalıyla aynı marka: koyu zemin, beyaz kedi "KY" logosu, altın rengi
   - Website: https://kandystudios.github.io/ky/
   - YouTube: https://www.youtube.com/@kystudiosgames
   - LinkedIn: https://www.linkedin.com/company/ky-studios/
-  - MatchMind (App Store): https://apps.apple.com/app/id6803246135
+  - MatchMind (App Store): https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=instagram&mt=8
 
 Şifre ve doğrulama kodu bu repoya yazılmaz.
 

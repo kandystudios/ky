@@ -52,7 +52,7 @@ Meet K&Y Studios 🐾 We're an indie studio making mobile games that are easy to
 🎲 Nori's Dice Journey: coming soon
 🔩 Turnwise: coming soon
 
-MatchMind: https://apps.apple.com/app/id6803246135
+MatchMind: https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=facebook&mt=8
 Website: https://kandystudios.github.io/ky/
 
 #indiegame #mobilegames #gamedev
