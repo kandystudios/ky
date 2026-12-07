@@ -206,7 +206,7 @@
   if (!app || !p) return;
 
   const P = p.privacy || {};
-  const anyData = P.ads || P.analytics || P.crashReports || P.account || P.gameCenter;
+  const anyData = P.ads || P.analytics || P.crashReports || P.account || P.gameCenter || P.playGames;
   const projUrl = `${ROOT}projects/${p.slug}/`;
   const titles = { project: null, privacy: S.privacy, support: S.support, terms: S.terms };
 
@@ -313,7 +313,7 @@
       P.ads && `<li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google AdMob</a></li>`,
       (P.analytics || P.crashReports) && `<li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google Firebase</a></li>`,
       (P.purchases || P.gameCenter) && `<li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple${P.gameCenter ? " (Game Center)" : " App Store"}</a></li>`,
-      P.purchases && `<li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play</a></li>`,
+      (P.purchases || P.playGames) && `<li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play${P.playGames ? " (Play Games)" : ""}</a></li>`,
     ].filter(Boolean);
 
     return legal(
@@ -359,6 +359,11 @@
                     tr: "<b>Game Center.</b> Apple Game Center’a giriş yaptıysanız, liderlik tablolarını göstermek için skorlarınız, yıldızlarınız ve başarımlarınız Apple’a gönderilir. Game Center profiliniz Apple tarafından kendi gizlilik politikasına göre yönetilir.",
                     en: "<b>Game Center.</b> If you are signed in to Apple Game Center, your scores, stars and achievements are sent to Apple to show leaderboards. Your Game Center profile is handled by Apple under its own privacy policy.",
                     ru: "<b>Game Center.</b> Если вы вошли в Apple Game Center, ваши очки, звёзды и достижения передаются Apple для отображения таблиц лидеров. Ваш профиль Game Center обрабатывается Apple в соответствии с её политикой конфиденциальности.",
+                  },
+                  P.playGames && {
+                    tr: "<b>Google Play Games.</b> Android’de Google Play Games’e giriş yaptıysanız, liderlik tablolarını ve başarımları göstermek için skorlarınız, yıldızlarınız ve başarım ilerlemeniz Google’a gönderilir. Play Games profiliniz Google tarafından kendi gizlilik politikasına göre yönetilir; Google hesap bilgilerinizi almayız.",
+                    en: "<b>Google Play Games.</b> On Android, if you are signed in to Google Play Games, your scores, stars and achievement progress are sent to Google to show leaderboards and achievements. Your Play Games profile is handled by Google under its own privacy policy; we do not receive your Google account details.",
+                    ru: "<b>Google Play Игры.</b> Если на Android вы вошли в Google Play Игры, ваши очки, звёзды и прогресс достижений передаются Google для отображения таблиц лидеров и достижений. Ваш профиль Play Игр обрабатывается Google в соответствии с её политикой конфиденциальности; мы не получаем данные вашего аккаунта Google.",
                   },
                   P.notifications && {
                     tr: "<b>Bildirimler.</b> İsteğe bağlı günlük hatırlatıcı cihazınızda yerel olarak planlanır. Uygulamadan veya cihaz ayarlarından dilediğiniz zaman kapatabilirsiniz.",
