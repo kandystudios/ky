@@ -32,9 +32,10 @@ window.KY_PROJECTS = [
       purchases: false,           // Uygulama içi satın alma yok
       account: false,             // Hesap yok, ilerleme cihazda
       gameCenter: true,           // Game Center liderlik tabloları ve başarımlar
+      playGames: true,            // Google Play Games liderlik tabloları ve başarımlar (Android)
       notifications: true,        // İsteğe bağlı günlük hatırlatıcı (yerel bildirim)
     },
-    updated: "2026-11-24",        // Yasal sayfaların "son güncelleme" tarihi
+    updated: "2026-12-07",        // Yasal sayfaların "son güncelleme" tarihi
     tags: { tr: ["Bulmaca", "Hafıza"], en: ["Puzzle", "Memory"], ru: ["Головоломка", "Память"] },
     tagline: {
       tr: "Eşleri bul, hafızanı zorla — her gün yeni bir görev.",

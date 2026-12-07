@@ -61,3 +61,7 @@ Website: https://kandystudios.github.io/ky/
 ## Paylaşım fikirleri
 
 1. Instagram Reels'leri: hesaplar bağlı olduğu için Instagram'dan paylaşırken "Facebook'ta da paylaş" seçilebilir.
+
+## Günlük Bulmaca Reel'i (5 Aralık 2026)
+
+Video: `../youtube/shorts_daily_challenge_1080x1920.mp4` (16 sn), `ct=facebook` bağlantısıyla. https://www.facebook.com/reel/2374128733352446/

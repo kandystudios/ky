@@ -53,3 +53,7 @@ Not: yazarken Escape'e basmak "taslak kaydet" penceresini açıyor.
 
 1. Cumartesileri `#screenshotsaturday` ile geliştirme ekran görüntüleri (Nori's Dice Journey, Turnwise).
 2. MatchMind güncellemeleri: kısa video + App Store bağlantısı.
+
+## Günlük Bulmaca gönderisi (5 Aralık 2026)
+
+Video: `../youtube/shorts_daily_challenge_1080x1920.mp4` (16 sn), `ct=x` bağlantısıyla. https://x.com/kystudiosgame/status/2129278562087653651
