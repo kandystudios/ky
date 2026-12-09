@@ -237,4 +237,83 @@ window.KY_PROJECTS = [
       ],
     },
   },
+
+  {
+    slug: "tombala-party",
+    name: "Tombala Party",
+    visual: "icon",
+    icon: "assets/projects/tombala-party/icon.png",
+    status: "soon",
+    platforms: ["android", "ios"],
+    stores: { appStore: "", googlePlay: "", web: "" },
+    // ⚠️ GİZLİLİK AYARLARI — Play Console "Veri güvenliği" ve App Store "App Privacy" beyanıyla aynı olmalı.
+    privacy: {
+      ads: true,                  // Google AdMob
+      analytics: true,            // Google Analytics for Firebase
+      crashReports: false,        // Crashlytics yok
+      purchases: false,           // Gerçek parayla satın alma yok; coin'ler sadece sanal
+      account: false,             // E-posta/şifreli hesap yok
+      online: true,               // Çevrimiçi odalar için sunucuda misafir hesap (oyuncu adı, coin, sonuçlar)
+      gameCenter: false,
+      playGames: false,
+      notifications: false,
+    },
+    updated: "2026-12-09",
+    tags: { tr: ["Tombala", "Parti"], en: ["Bingo", "Party"], ru: ["Лото", "Вечеринка"] },
+    tagline: {
+      tr: "Arkadaşlarınla tombala gecesi — aynı odada ya da çevrimiçi.",
+      en: "Tambola night with friends — in the same room or online.",
+      ru: "Вечер лото с друзьями — в одной комнате или онлайн.",
+    },
+    summary: {
+      tr: "Klasik tombala (Tambola, Housie) masası telefonunda. Çevrimiçi oda kur, aynı Wi-Fi’da arkadaşlarınla oyna ya da bilgisayara karşı internetsiz oyna.",
+      en: "The classic Tambola (Housie) table on your phone. Create an online room, play with friends on the same Wi-Fi or play offline against computer players.",
+      ru: "Классическое лото (Tambola, Housie) в вашем телефоне. Создайте онлайн-комнату, играйте с друзьями в одной Wi-Fi сети или офлайн против компьютера.",
+    },
+    description: {
+      tr: "Tombala Party, Hindistan’da Tambola ya da Housie olarak bilinen 90 toplu tombala oyununu arkadaş toplantılarına taşır. Bir oda kur, kodu paylaş ve sayılar çekilirken kartlarını işaretle. İlk Beş, Üst Çizgi, Orta Çizgi, Alt Çizgi ve Tombala (Full House) ödüllerini ilk sen yakala. Çevrimiçi odalarda coin kazan, günlük ödülünü al ve kart temaları, sayı stilleri gibi kozmetiklerle masanı süsle. İnternet yoksa aynı Wi-Fi’daki arkadaşlarınla ya da bilgisayar oyuncularına karşı oynamaya devam et.",
+      en: "Tombala Party brings 90-ball Tambola, also known as Housie, to your get-togethers. Create a room, share the code and mark your tickets as the numbers are called. Be the first to grab Early Five, Top Line, Middle Line, Bottom Line and Full House. Earn coins in online rooms, collect your daily reward and dress up your table with ticket themes and number styles. No internet? Keep playing with friends on the same Wi-Fi or against computer players.",
+      ru: "Tombala Party переносит лото на 90 бочонков, известное как Tambola или Housie, на ваши встречи с друзьями. Создайте комнату, поделитесь кодом и отмечайте числа на билетах по мере их выпадения. Первым соберите «Первые пять», верхний, средний и нижний ряд и «Полный дом». Зарабатывайте монеты в онлайн-комнатах, получайте ежедневную награду и украшайте стол темами билетов и стилями чисел. Нет интернета? Играйте с друзьями в одной Wi-Fi сети или против компьютера.",
+    },
+    features: {
+      tr: [
+        ["Çevrimiçi odalar", "Oda kur, kodu paylaş, arkadaşlarınla aynı masada oyna."],
+        ["Aynı Wi-Fi’da oyna", "Aynı ağdaki telefonlarla internet olmadan parti."],
+        ["Beş ödül", "İlk Beş, Üst, Orta ve Alt Çizgi ve Tombala."],
+        ["Coin ve kozmetikler", "Günlük ödül, kart temaları ve sayı stilleri."],
+      ],
+      en: [
+        ["Online rooms", "Create a room, share the code and play at the same table with friends."],
+        ["Same Wi-Fi play", "Party with phones on the same network, no internet needed."],
+        ["Five prizes", "Early Five, Top, Middle and Bottom Line, and Full House."],
+        ["Coins and cosmetics", "Daily reward, ticket themes and number styles."],
+      ],
+      ru: [
+        ["Онлайн-комнаты", "Создайте комнату, поделитесь кодом и играйте за одним столом с друзьями."],
+        ["Игра по Wi-Fi", "Вечеринка на телефонах в одной сети без интернета."],
+        ["Пять призов", "Первые пять, верхний, средний и нижний ряд и «Полный дом»."],
+        ["Монеты и украшения", "Ежедневная награда, темы билетов и стили чисел."],
+      ],
+    },
+    faq: {
+      tr: [
+        ["Hesap açmam gerekiyor mu?", "Hayır. Çevrimiçi oynamak için yalnızca bir oyuncu adı seçersin; sana otomatik olarak bir misafir hesap açılır."],
+        ["Coin’leri gerçek parayla alabilir miyim?", "Hayır. Coin’ler yalnızca oyun içinde kazanılan sanal öğelerdir; satın alınamaz ve gerçek paraya çevrilemez."],
+        ["İnternetsiz oynayabilir miyim?", "Evet. Çevrimdışı modda bilgisayara karşı, Aynı Wi-Fi modunda arkadaşlarınla internetsiz oynayabilirsin."],
+        ["Reklam var mı?", "Evet, oyun ücretsizdir ve reklamlarla desteklenir."],
+      ],
+      en: [
+        ["Do I need an account?", "No. To play online you just pick a player name and a guest account is created for you automatically."],
+        ["Can I buy coins with real money?", "No. Coins are virtual items earned in the game; they cannot be bought or exchanged for real money."],
+        ["Can I play without internet?", "Yes. Play against computer players in Offline mode, or with friends in Same Wi-Fi mode."],
+        ["Are there ads?", "Yes, the game is free and supported by ads."],
+      ],
+      ru: [
+        ["Нужна ли учётная запись?", "Нет. Для онлайн-игры достаточно выбрать имя игрока — гостевая учётная запись создаётся автоматически."],
+        ["Можно ли купить монеты за реальные деньги?", "Нет. Монеты — виртуальные предметы, которые зарабатываются в игре; их нельзя купить или обменять на деньги."],
+        ["Можно ли играть без интернета?", "Да. Играйте против компьютера в режиме «Офлайн» или с друзьями в режиме «Одна Wi-Fi сеть»."],
+        ["Есть ли реклама?", "Да, игра бесплатная и поддерживается рекламой."],
+      ],
+    },
+  },
 ];
