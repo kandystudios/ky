@@ -206,7 +206,7 @@
   if (!app || !p) return;
 
   const P = p.privacy || {};
-  const anyData = P.ads || P.analytics || P.crashReports || P.account || P.gameCenter || P.playGames;
+  const anyData = P.ads || P.analytics || P.crashReports || P.account || P.online || P.gameCenter || P.playGames;
   const projUrl = `${ROOT}projects/${p.slug}/`;
   const titles = { project: null, privacy: S.privacy, support: S.support, terms: S.terms };
 
@@ -335,6 +335,11 @@
                     en: "<b>Advertising.</b> The App shows ads through third-party advertising services (such as Google AdMob). These services may collect device identifiers (such as the advertising ID), IP address, approximate location and information about how you interact with ads, in order to show and measure ads. On iOS, personalised ads are only shown if you allow tracking via Apple’s App Tracking Transparency prompt. You can reset or limit your advertising ID in your device settings at any time.",
                     ru: "<b>Реклама.</b> Приложение показывает рекламу через сторонние рекламные сервисы (например, Google AdMob). Эти сервисы могут собирать идентификаторы устройства (например, рекламный идентификатор), IP-адрес, приблизительное местоположение и сведения о взаимодействии с рекламой, чтобы показывать и оценивать её. На iOS персонализированная реклама показывается, только если вы разрешили отслеживание в запросе Apple App Tracking Transparency. Рекламный идентификатор можно в любой момент сбросить или ограничить в настройках устройства.",
                   },
+                  P.adConsent && {
+                    tr: "<b>Reklam izni.</b> Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de reklam verisi işlenmeden önce Google’ın izin formu (UMP) gösterilir. Seçiminizi dilediğiniz zaman Uygulamadaki “Gizlilik ayarları” menüsünden değiştirebilirsiniz.",
+                    en: "<b>Ad consent.</b> In the European Economic Area, the UK and Switzerland, Google’s consent form (UMP) is shown before any advertising data is processed. You can change your choice at any time from the “Privacy settings” menu in the App.",
+                    ru: "<b>Согласие на рекламу.</b> В Европейской экономической зоне, Великобритании и Швейцарии перед обработкой рекламных данных показывается форма согласия Google (UMP). Свой выбор можно изменить в любой момент в меню «Настройки конфиденциальности» в Приложении.",
+                  },
                   P.analytics && {
                     tr: "<b>Analitik.</b> Uygulamanın nasıl kullanıldığını anlamak için bir analitik servisi (ör. Google Analytics for Firebase) kullanırız — örneğin hangi bölümlerin oynandığı ve oturumların ne kadar sürdüğü. Bu veriler cihaz tanımlayıcılarıyla ilişkilendirilebilir ancak adınız veya iletişim bilgilerinizle ilişkilendirilmez.",
                     en: "<b>Analytics.</b> We use an analytics service (such as Google Analytics for Firebase) to understand how the App is used — for example which levels are played and how long sessions last. This data may be associated with device identifiers but is not linked to your name or contact details.",
@@ -349,6 +354,11 @@
                     tr: "<b>Hesap.</b> Hesap oluşturursanız, giriş yapabilmeniz ve ilerlemenizi senkronize edebilmeniz için verdiğiniz bilgileri (ör. e-posta adresi veya kullanıcı adı) saklarız. Hesabınızın silinmesini dilediğiniz zaman talep edebilirsiniz (bkz. “Haklarınız”).",
                     en: "<b>Account.</b> If you create an account, we store the information you provide (such as your email address or username) so you can sign in and sync your progress. You can ask us to delete your account at any time (see “Your rights”).",
                     ru: "<b>Учётная запись.</b> Если вы создаёте учётную запись, мы храним предоставленные вами данные (например, email или имя пользователя), чтобы вы могли входить и синхронизировать прогресс. Вы можете в любой момент запросить удаление учётной записи (см. «Ваши права»).",
+                  },
+                  P.online && {
+                    tr: "<b>Çevrimiçi oyun.</b> Çevrimiçi odalarda oynayabilmeniz için sunucularımızda size bir misafir hesabı açılır. Bu hesapta seçtiğiniz oyuncu adı, dil tercihiniz, oyun sonuçlarınız, sanal coin bakiyeniz ve kozmetik eşyalarınız saklanır. Oyuncu adınız aynı odadaki diğer oyunculara gösterilir. Kötüye kullanımı önlemek için bağlantı sırasında IP adresiniz geçici olarak işlenir. Coin’ler yalnızca oyun içi sanal öğelerdir; gerçek parayla satın alınamaz ve gerçek paraya çevrilemez. Aynı Wi-Fi ve Çevrimdışı modlar sunucularımıza veri göndermez.",
+                    en: "<b>Online play.</b> To let you play in online rooms, a guest account is created for you on our servers. It stores the player name you choose, your language preference, your game results, your virtual coin balance and your cosmetic items. Your player name is shown to the other players in the same room. Your IP address is processed temporarily while you are connected, to prevent abuse. Coins are in-game virtual items only; they cannot be bought with or exchanged for real money. The Same Wi-Fi and Offline modes do not send data to our servers.",
+                    ru: "<b>Онлайн-игра.</b> Чтобы вы могли играть в онлайн-комнатах, на наших серверах создаётся гостевая учётная запись. В ней хранятся выбранное вами имя игрока, язык, результаты игр, баланс виртуальных монет и косметические предметы. Ваше имя игрока видят другие игроки в той же комнате. Во время подключения ваш IP-адрес временно обрабатывается для защиты от злоупотреблений. Монеты — только виртуальные игровые предметы: их нельзя купить за реальные деньги или обменять на них. Режимы «Одна Wi-Fi сеть» и «Офлайн» не передают данные на наши серверы.",
                   },
                   P.purchases && {
                     tr: "<b>Uygulama içi satın almalar.</b> Satın almalar tamamen Apple (App Store) veya Google (Google Play) tarafından işlenir. Ödeme bilgilerinizi hiçbir zaman almayız veya saklamayız; yalnızca içeriği açabilmek için satın alma yapıldığına dair onay alırız.",
