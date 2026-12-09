@@ -248,7 +248,8 @@ window.KY_PROJECTS = [
     stores: { appStore: "", googlePlay: "", web: "" },
     // ⚠️ GİZLİLİK AYARLARI — Play Console "Veri güvenliği" ve App Store "App Privacy" beyanıyla aynı olmalı.
     privacy: {
-      ads: true,                  // Google AdMob
+      ads: true,                  // Google AdMob (banner + geçiş reklamı)
+      adConsent: true,            // EEA/UK için Google UMP izin formu, menüde "Gizlilik ayarları"
       analytics: true,            // Google Analytics for Firebase
       crashReports: false,        // Crashlytics yok
       purchases: false,           // Gerçek parayla satın alma yok; coin'ler sadece sanal
