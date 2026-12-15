@@ -251,15 +251,15 @@ window.KY_PROJECTS = [
       ads: true,                  // Google AdMob (banner + geçiş reklamı)
       adConsent: true,            // EEA/UK için Google UMP izin formu, menüde "Gizlilik ayarları"
       analytics: true,            // Google Analytics for Firebase
-      crashReports: false,        // Crashlytics yok
+      crashReports: true,         // Firebase Crashlytics
       purchases: false,           // Gerçek parayla satın alma yok; coin'ler sadece sanal
       account: false,             // E-posta/şifreli hesap yok
       online: true,               // Çevrimiçi odalar için sunucuda misafir hesap (oyuncu adı, coin, sonuçlar)
       gameCenter: false,
-      playGames: false,
+      playGames: "leaderboards",  // Google Play Games, yalnızca sıralama tabloları (başarım yok)
       notifications: false,
     },
-    updated: "2026-12-09",
+    updated: "2026-12-15",
     tags: { tr: ["Tombala", "Parti"], en: ["Bingo", "Party"], ru: ["Лото", "Вечеринка"] },
     tagline: {
       tr: "Arkadaşlarınla tombala gecesi — aynı odada ya da çevrimiçi.",
