@@ -248,18 +248,20 @@ window.KY_PROJECTS = [
     stores: { appStore: "", googlePlay: "", web: "" },
     // ⚠️ GİZLİLİK AYARLARI — Play Console "Veri güvenliği" ve App Store "App Privacy" beyanıyla aynı olmalı.
     privacy: {
-      ads: true,                  // Google AdMob (banner + geçiş reklamı)
+      ads: true,                  // Google AdMob (banner + geçiş + ödüllü reklam)
+      rewardedAds: true,          // İsteğe bağlı ödüllü reklam (coin)
       adConsent: true,            // EEA/UK için Google UMP izin formu, menüde "Gizlilik ayarları"
       analytics: true,            // Google Analytics for Firebase
       crashReports: true,         // Firebase Crashlytics
       purchases: false,           // Gerçek parayla satın alma yok; coin'ler sadece sanal
       account: false,             // E-posta/şifreli hesap yok
       online: true,               // Çevrimiçi odalar için sunucuda misafir hesap (oyuncu adı, coin, sonuçlar)
+      accountDeletion: true,      // Ayarlar > Çevrimiçi hesabımı sil (DELETE /v1/me)
       gameCenter: false,
       playGames: "leaderboards",  // Google Play Games, yalnızca sıralama tabloları (başarım yok)
       notifications: false,
     },
-    updated: "2026-12-15",
+    updated: "2026-12-18",
     tags: { tr: ["Tombala", "Parti"], en: ["Bingo", "Party"], ru: ["Лото", "Вечеринка"] },
     tagline: {
       tr: "Arkadaşlarınla tombala gecesi — aynı odada ya da çevrimiçi.",

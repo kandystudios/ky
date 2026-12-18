@@ -340,6 +340,11 @@
                     en: "<b>Ad consent.</b> In the European Economic Area, the UK and Switzerland, Google’s consent form (UMP) is shown before any advertising data is processed. You can change your choice at any time from the “Privacy settings” menu in the App.",
                     ru: "<b>Согласие на рекламу.</b> В Европейской экономической зоне, Великобритании и Швейцарии перед обработкой рекламных данных показывается форма согласия Google (UMP). Свой выбор можно изменить в любой момент в меню «Настройки конфиденциальности» в Приложении.",
                   },
+                  P.rewardedAds && {
+                    tr: "<b>Ödüllü reklamlar.</b> Uygulama içi ödül (ör. coin) kazanmak için isteğe bağlı olarak reklam izleyebilirsiniz. Bu reklamları da Google AdMob gösterir ve yukarıda anlatılan veriler bunlar için de işlenir. İzlemek zorunlu değildir.",
+                    en: "<b>Rewarded ads.</b> You can choose to watch an ad to earn an in-game reward (such as coins). These ads are also shown by Google AdMob, and the data described above is processed for them too. Watching them is optional.",
+                    ru: "<b>Реклама за вознаграждение.</b> Вы можете по желанию посмотреть рекламу и получить игровую награду (например, монеты). Её также показывает Google AdMob, и для неё обрабатываются те же данные, что описаны выше. Просмотр необязателен.",
+                  },
                   P.analytics && {
                     tr: "<b>Analitik.</b> Uygulamanın nasıl kullanıldığını anlamak için bir analitik servisi (ör. Google Analytics for Firebase) kullanırız — örneğin hangi bölümlerin oynandığı ve oturumların ne kadar sürdüğü. Bu veriler cihaz tanımlayıcılarıyla ilişkilendirilebilir ancak adınız veya iletişim bilgilerinizle ilişkilendirilmez.",
                     en: "<b>Analytics.</b> We use an analytics service (such as Google Analytics for Firebase) to understand how the App is used — for example which levels are played and how long sessions last. This data may be associated with device identifiers but is not linked to your name or contact details.",
@@ -416,7 +421,22 @@
         ],
         [
           { tr: "Verilerin saklanması ve silinmesi", en: "Data retention and deletion", ru: "Хранение и удаление данных" },
-          [anyData
+          [P.accountDeletion && {
+                tr: "<b>Çevrimiçi hesabınızı silme.</b> Uygulamada Ayarlar &gt; “Çevrimiçi hesabımı sil” seçeneğini kullanın. Uygulamayı kaldırdıysanız {email} adresine oyuncu adınızı yazarak da silme isteyebilirsiniz.",
+                en: "<b>Deleting your online account.</b> In the App, use Settings &gt; “Delete my online account”. If you have already uninstalled the App, you can also request deletion by emailing {email} with your player name.",
+                ru: "<b>Удаление онлайн-аккаунта.</b> В Приложении выберите «Настройки» &gt; «Удалить онлайн-аккаунт» (Delete my online account). Если вы уже удалили Приложение, напишите на {email} и укажите имя игрока.",
+              },
+              P.accountDeletion && {
+                tr: "Uygulamadan sildiğinizde oyuncu adınız, dil tercihiniz, oturumlarınız, sunucudaki coin bakiyeniz ve coin geçmişiniz, ödül kayıtlarınız ve sunucudaki kozmetik eşyalarınız hemen silinir. Diğer oyuncuların geçmişi bozulmasın diye oynanmış oyunların kayıtları adınız olmadan, “Deleted player” olarak kalır. Silinen veriler yedeklerden en geç 30 gün içinde kalkar. Telefonunuzdaki coin, eşya ve istatistikler bu işlemden etkilenmez.",
+                en: "When you delete it in the App, your player name, language preference, sessions, server coin balance and coin history, reward records and server cosmetic items are deleted immediately. Records of games already played are kept without your name, as “Deleted player”, so that other players’ history stays intact. Deleted data is removed from backups within 30 days. Coins, items and statistics on your phone are not affected.",
+                ru: "При удалении в Приложении сразу удаляются имя игрока, язык, сеансы, баланс и история монет на сервере, записи о наградах и косметические предметы на сервере. Записи о сыгранных играх сохраняются без вашего имени, как «Deleted player», чтобы не нарушать историю других игроков. Из резервных копий удалённые данные исчезают не позднее чем через 30 дней. Монеты, предметы и статистика на вашем телефоне не затрагиваются.",
+              },
+              P.accountDeletion && {
+                tr: "Silmediğiniz sürece çevrimiçi hesap verileriniz Almanya’daki (Frankfurt) sunucumuzda saklanır. IP adresi içeren sunucu erişim kayıtları güvenlik amacıyla sınırlı süre tutulur ve yenileri geldikçe silinir.",
+                en: "Unless you delete it, your online account data is stored on our server in Germany (Frankfurt). Server access logs, which include IP addresses, are kept for a limited time for security and are overwritten as new entries arrive.",
+                ru: "Пока вы не удалите аккаунт, его данные хранятся на нашем сервере в Германии (Франкфурт). Журналы доступа к серверу, содержащие IP-адреса, хранятся ограниченное время в целях безопасности и перезаписываются по мере появления новых записей.",
+              },
+              anyData
             ? {
                 tr: "Yerel veriler Uygulamayı kaldırdığınızda silinir. Üçüncü taraf servislerin topladığı veriler, bu servislerin kendi saklama politikalarına göre tutulur. Sizinle ilgili verilerin silinmesini talep etmek için {email} adresine de yazabilirsiniz.",
                 en: "Local data is deleted when you uninstall the App. Data collected by third-party services is kept according to their own retention policies. You can also email {email} to request deletion of any data related to you.",
