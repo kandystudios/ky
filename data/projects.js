@@ -257,11 +257,11 @@ window.KY_PROJECTS = [
       account: false,             // E-posta/şifreli hesap yok
       online: true,               // Çevrimiçi odalar için sunucuda misafir hesap (oyuncu adı, coin, sonuçlar)
       accountDeletion: true,      // Ayarlar > Çevrimiçi hesabımı sil (DELETE /v1/me)
-      gameCenter: false,
+      gameCenter: "leaderboards", // Apple Game Center, yalnızca sıralama tabloları (iOS)
       playGames: "leaderboards",  // Google Play Games, yalnızca sıralama tabloları (başarım yok)
       notifications: false,
     },
-    updated: "2026-12-18",
+    updated: "2026-12-19",
     tags: { tr: ["Tombala", "Parti"], en: ["Bingo", "Party"], ru: ["Лото", "Вечеринка"] },
     tagline: {
       tr: "Arkadaşlarınla tombala gecesi — aynı odada ya da çevrimiçi.",
