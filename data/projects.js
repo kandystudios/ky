@@ -102,9 +102,13 @@ window.KY_PROJECTS = [
     name: "Nori's Dice Journey",
     visual: "icon",
     icon: "assets/projects/noris-dice-journey/icon.png",
-    status: "soon",
+    status: "live",
     platforms: ["android", "ios"],
-    stores: { appStore: "", googlePlay: "", web: "" },
+    stores: {
+      appStore: "https://apps.apple.com/app/id6840954875",
+      googlePlay: "https://play.google.com/store/apps/details?id=com.kystudios.dicejourney&referrer=utm_source%3Dkysite%26utm_medium%3Dwebsite",
+      web: "",
+    },
     // ⚠️ GİZLİLİK AYARLARI — Play Console "Veri güvenliği" ve App Store "App Privacy" beyanıyla aynı olmalı.
     privacy: {
       ads: true,                  // Google AdMob, yalnızca isteğe bağlı ödüllü videolar (UMP onay penceresi var)
