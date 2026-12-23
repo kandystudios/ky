@@ -185,8 +185,18 @@ window.KY_PROJECTS = [
     stores: { appStore: "", googlePlay: "", web: "" },
     // ⚠️ GİZLİLİK AYARLARI — yayına çıkmadan önce uygulamanın gerçekte kullandıklarına göre düzelt
     // ve App Store / Play Console'daki veri beyanıyla aynı yap.
-    privacy: { ads: false, analytics: false, crashReports: false, purchases: false, account: false, gameCenter: false, notifications: false },
-    updated: "2026-11-24",
+    privacy: {
+      ads: true,                  // Google AdMob (geçiş + ödüllü reklam)
+      rewardedAds: true,          // İsteğe bağlı ödüllü reklam (coin, güçlendirici)
+      adConsent: "choices",       // EEA/UK için Google UMP izin formu, Ayarlar'da "Gizlilik tercihleri"
+      analytics: false,           // Oyun olayları yalnızca cihazda tutulur, hiçbir yere gönderilmez
+      crashReports: false,        // Çökme kayıtları yalnızca cihazda
+      purchases: false,
+      account: false,
+      gameCenter: false,          // ⚠️ iOS sürümü Game Center kullanıyor: iOS yayınlanmadan önce true yap
+      notifications: false,
+    },
+    updated: "2026-12-23",
     tags: { tr: ["Bulmaca", "Strateji"], en: ["Puzzle", "Strategy"], ru: ["Головоломка", "Стратегия"] },
     tagline: {
       tr: "Vidaları sök, plakaları serbest bırak.",
