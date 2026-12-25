@@ -198,10 +198,11 @@ window.KY_PROJECTS = [
       sharingChoice: true,        // AEA/BK/İsviçre'de önce sorulur, Ayarlar'dan her yerde kapatılır
       purchases: false,
       account: false,
-      gameCenter: false,          // ⚠️ iOS sürümü Game Center kullanıyor: iOS yayınlanmadan önce true yap
+      gameCenter: true,           // Game Center liderlik tabloları ve başarımlar (iOS)
+      updateCheck: true,          // iOS: açılışta App Store'da yeni sürüm var mı diye Apple'a sorulur
       notifications: false,
     },
-    updated: "2026-12-24",
+    updated: "2026-12-25",
     tags: { tr: ["Bulmaca", "Strateji"], en: ["Puzzle", "Strategy"], ru: ["Головоломка", "Стратегия"] },
     tagline: {
       tr: "Vidaları sök, plakaları serbest bırak.",
