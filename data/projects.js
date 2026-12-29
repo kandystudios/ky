@@ -20,7 +20,7 @@ window.KY_PROJECTS = [
     platforms: ["ios", "android"], // "ios" | "android" | "web"  (store linki boşsa "Yakında" görünür)
     stores: {
       appStore: "https://apps.apple.com/app/apple-store/id6803246135?pt=128142251&ct=website&mt=8",
-      googlePlay: "",             // Play Store linki gelince buraya yapıştır
+      googlePlay: "https://play.google.com/store/apps/details?id=com.matchmindcards.app&utm_source=website",
       web: "",
     },
     // ⚠️ GİZLİLİK AYARLARI — App Store'daki "App Privacy" beyanıyla aynı olmalı.
