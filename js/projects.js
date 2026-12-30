@@ -73,6 +73,7 @@
     cards.insertAdjacentHTML(
       "afterbegin",
       projects
+        .filter((p) => !p.hidden)
         .map(
           (p) => `
       <a class="card reveal tilt" href="projects/${p.slug}/">
@@ -88,7 +89,7 @@
         .join("")
     );
     const live = document.querySelector("[data-count-projects]");
-    if (live) live.dataset.count = projects.filter((p) => p.status !== "soon").length;
+    if (live) live.dataset.count = projects.filter((p) => !p.hidden && p.status !== "soon").length;
   }
 
   /* =========================================================
@@ -110,7 +111,7 @@
     document.querySelector("title").setAttribute("data-i18n", k);
 
     const appLinks = (kind) =>
-      `<ul>${projects.map((x) => `<li><a href="${ROOT}projects/${x.slug}/${kind}/">${x.name}</a></li>`).join("")}</ul>`;
+      `<ul>${projects.filter((p) => !p.hidden).map((x) => `<li><a href="${ROOT}projects/${x.slug}/${kind}/">${x.name}</a></li>`).join("")}</ul>`;
     const ext = (href, label) => `<a href="${href}" target="_blank" rel="noopener">${label}</a>`;
 
     const secs = isPriv
@@ -206,7 +207,7 @@
   if (!app || !p) return;
 
   const P = p.privacy || {};
-  const anyData = P.ads || P.analytics || P.crashReports || P.account || P.online || P.gameCenter || P.playGames;
+  const anyData = P.ads || P.analytics || P.crashReports || P.account || P.online || P.gameCenter || P.playGames || P.localPlay;
   const projUrl = `${ROOT}projects/${p.slug}/`;
   const titles = { project: null, privacy: S.privacy, support: S.support, terms: S.terms };
 
@@ -219,10 +220,11 @@
   const crumb = (current) => `
     <nav class="crumb reveal" aria-label="Breadcrumb">
       <a href="${ROOT}index.html#projects">${t(S.projects)}</a><span>/</span>
-      ${current ? `<a href="${projUrl}">${p.name}</a><span>/</span>${t(current, "span", 'aria-current="page"')}` : `<span aria-current="page">${p.name}</span>`}
+      ${current ? `${p.hidden ? `<span>${p.name}</span>` : `<a href="${projUrl}">${p.name}</a>`}<span>/</span>${t(current, "span", 'aria-current="page"')}` : `<span aria-current="page">${p.name}</span>`}
     </nav>`;
 
-  const legalNav = (active) => `
+  // Hidden projects have only the pages made by hand, so they get no links to the others
+  const legalNav = (active) => p.hidden ? "" : `
     <div class="legal-links reveal">
       ${[["support", S.support, S.supportD], ["privacy", S.privacy, S.privacyD], ["terms", S.terms, S.termsD]]
         .map(([k, title, desc]) => `<a class="legal-card${k === active ? " is-active" : ""}" href="${projUrl}${k}/">${t(title, "strong")}${t(desc, "span")}<i>→</i></a>`)
@@ -308,12 +310,47 @@
   const li = (items) => `<ul>${items.filter(Boolean).map((x) => t(x, "li", "", { app: p.name, email: mail })).join("")}</ul>`;
 
   /* ---------- Privacy ---------- */
+  // Games played directly between phones on the same Wi-Fi, without a server of ours
+  const LOCAL_PLAY = [
+    {
+      tr: "<b>Bize gelen veri yok.</b> Uygulamada hesap, reklam, analitik veya takip aracı yoktur. Oyun sunucusu işletmiyoruz; oyun bize hiçbir veri göndermez.",
+      en: "<b>Nothing is sent to us.</b> The App has no accounts, ads, analytics or tracking tools. We do not run a game server, and the game does not send us any data.",
+      ru: "<b>Нам ничего не отправляется.</b> В Приложении нет учётных записей, рекламы, аналитики и средств отслеживания. У нас нет игрового сервера, и игра не отправляет нам никаких данных.",
+    },
+    {
+      tr: "<b>Telefonunuzda kalanlar.</b> Oyuncu adınız, oyun paranız, kıyafetleriniz, ilerlemeniz, ayarlarınız, son yazdığınız oda adresi ve bağlantı koptuğunda odaya dönmenizi sağlayan rastgele bir sayı.",
+      en: "<b>What stays on your phone.</b> Your player name, coins, clothes, progress, settings, the last room address you typed, and a random number that lets you return to a room after a lost connection.",
+      ru: "<b>Что остаётся на телефоне.</b> Имя игрока, монеты, одежда, прогресс, настройки, последний введённый адрес комнаты и случайное число, которое позволяет вернуться в комнату после потери связи.",
+    },
+    {
+      tr: "<b>Odanızdaki diğer telefonlara gidenler.</b> Maçlar aynı Wi-Fi’daki telefonlar arasında doğrudan oynanır; odayı bir oyuncunun telefonu yönetir. Bunun için seçtiğiniz oyuncu adı, kıyafetleriniz, oyundaki hareketleriniz ve hızlı tepkileriniz, telefonunuzun bu Wi-Fi’daki ağ adresi ve yukarıdaki rastgele sayı (odayı yöneten telefona) ya da ondan üretilen bir kod (odadaki tüm telefonlara) gönderilir. Oyun bu verileri diğer telefonlara kaydetmez.",
+      en: "<b>What goes to the other phones in your room.</b> Matches run directly between phones on the same Wi-Fi, and one player’s phone runs the room. For this, the phones exchange the player name you choose, your clothes, your movements and quick reactions in the game, your phone’s network address in this Wi-Fi, and the random number above (to the phone that runs the room) or a code made from it (to all phones in the room). The game does not save this data on the other phones.",
+      ru: "<b>Что получают другие телефоны в комнате.</b> Матчи проходят напрямую между телефонами в одной сети Wi-Fi, а комнатой управляет телефон одного из игроков. Для этого телефоны обмениваются выбранным вами именем игрока, одеждой, движениями и быстрыми реакциями в игре, сетевым адресом телефона в этой сети Wi-Fi и указанным выше случайным числом (для телефона, управляющего комнатой) или полученным из него кодом (для всех телефонов в комнате). Игра не сохраняет эти данные на других телефонах.",
+    },
+    {
+      tr: "<b>Bu mesajlar şifreli değildir.</b> Aynı Wi-Fi’daki teknik bilgisi olan biri bunları okuyabilir. Lütfen gerçek adınızı ve soyadınızı kullanmayın ve güvendiğiniz ağlarda oynayın. Oda ararken telefonunuz Wi-Fi ağına açık bir oda olup olmadığını da sorar.",
+      en: "<b>These messages are not encrypted.</b> Somebody on the same Wi-Fi with technical knowledge could read them. Please do not use your real full name, and play on networks you trust. While you look for a room, your phone also asks the Wi-Fi whether a room is open.",
+      ru: "<b>Эти сообщения не шифруются.</b> Человек с техническими знаниями в той же сети Wi-Fi может их прочитать. Не используйте настоящие имя и фамилию и играйте в сетях, которым доверяете. При поиске комнаты телефон также спрашивает сеть Wi-Fi, есть ли открытая комната.",
+    },
+    {
+      tr: "<b>Sonucu paylaşma.</b> “Paylaş”a dokunursanız telefonunuzun paylaşım penceresi, sonucu ve oyuncu adlarını gösteren bir resimle açılır. Resim yalnızca sizin gönderdiğiniz yere gider.",
+      en: "<b>Sharing a result.</b> If you tap “Share”, your phone’s own share window opens with a picture that shows the result and the player names. It only goes where you send it.",
+      ru: "<b>Отправка результата.</b> Если нажать «Поделиться», откроется системное окно телефона с картинкой, на которой показаны результат и имена игроков. Она попадёт только туда, куда вы её отправите.",
+    },
+    {
+      tr: "<b>Google Play.</b> Oyunu Google Play’den indirirsiniz; Google bunun için verileri kendi gizlilik politikasına göre işler. Telefonunuzda kullanım ve teşhis verilerini paylaşmayı kabul ettiyseniz Google bize çökme ve performans raporları gösterir. Bu raporlarda adınızı göremeyiz.",
+      en: "<b>Google Play.</b> You get the game from Google Play, and Google processes data for this under its own privacy policy. If you agreed on your phone to share usage and diagnostic data, Google shows us crash and performance reports. We cannot see your name in them.",
+      ru: "<b>Google Play.</b> Вы загружаете игру из Google Play, и Google обрабатывает для этого данные согласно своей политике конфиденциальности. Если вы разрешили на телефоне передачу данных об использовании и диагностике, Google показывает нам отчёты о сбоях и производительности. Вашего имени в них мы не видим.",
+    },
+  ];
+
   const renderPrivacy = () => {
     const third = [
       P.ads && `<li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google AdMob</a></li>`,
       (P.analytics || P.crashReports) && `<li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google Firebase</a></li>`,
       (P.purchases || P.gameCenter) && `<li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple${P.gameCenter ? " (Game Center)" : " App Store"}</a></li>`,
       (P.purchases || P.playGames) && `<li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play${P.playGames ? " (Play Games)" : ""}</a></li>`,
+      P.localPlay && `<li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play</a></li>`,
     ].filter(Boolean);
 
     return legal(
@@ -329,7 +366,7 @@
           anyData
             ? [
                 li([
-                  { tr: "<b>Cihazınızda.</b> İlerlemeniz ve ayarlarınız cihazınızda yerel olarak saklanır.", en: "<b>On your device.</b> Your progress and settings are stored locally on your device.", ru: "<b>На вашем устройстве.</b> Ваш прогресс и настройки хранятся локально на устройстве." },
+                  !P.localPlay && { tr: "<b>Cihazınızda.</b> İlerlemeniz ve ayarlarınız cihazınızda yerel olarak saklanır.", en: "<b>On your device.</b> Your progress and settings are stored locally on your device.", ru: "<b>На вашем устройстве.</b> Ваш прогресс и настройки хранятся локально на устройстве." },
                   P.ads && {
                     tr: `<b>${P.kidsAndroid ? "iOS’ta reklamlar" : "Reklam"}.</b> Uygulama, üçüncü taraf reklam servisleri (ör. Google AdMob) aracılığıyla reklam gösterir. Bu servisler reklamları göstermek ve ölçmek amacıyla cihaz tanımlayıcılarını (ör. reklam kimliği), IP adresini, yaklaşık konumu ve reklamlarla etkileşiminize dair bilgileri toplayabilir. iOS’ta kişiselleştirilmiş reklamlar yalnızca Apple’ın Uygulama Takip Şeffaflığı izninde takibe izin verirseniz gösterilir. Reklam kimliğinizi cihaz ayarlarından dilediğiniz zaman sıfırlayabilir veya sınırlayabilirsiniz.`,
                     en: `<b>${P.kidsAndroid ? "Advertising on iOS" : "Advertising"}.</b> The App shows ads through third-party advertising services (such as Google AdMob). These services may collect device identifiers (such as the advertising ID), IP address, approximate location and information about how you interact with ads, in order to show and measure ads. On iOS, personalised ads are only shown if you allow tracking via Apple’s App Tracking Transparency prompt. You can reset or limit your advertising ID in your device settings at any time.`,
@@ -375,6 +412,7 @@
                     en: "<b>Online play.</b> To let you play in online rooms, a guest account is created for you on our servers. It stores the player name you choose, your language preference, your game results, your virtual coin balance and your cosmetic items. Your player name is shown to the other players in the same room. Your IP address is processed temporarily while you are connected, to prevent abuse. Coins are in-game virtual items only; they cannot be bought with or exchanged for real money. The Same Wi-Fi and Offline modes do not send data to our servers.",
                     ru: "<b>Онлайн-игра.</b> Чтобы вы могли играть в онлайн-комнатах, на наших серверах создаётся гостевая учётная запись. В ней хранятся выбранное вами имя игрока, язык, результаты игр, баланс виртуальных монет и косметические предметы. Ваше имя игрока видят другие игроки в той же комнате. Во время подключения ваш IP-адрес временно обрабатывается для защиты от злоупотреблений. Монеты — только виртуальные игровые предметы: их нельзя купить за реальные деньги или обменять на них. Режимы «Одна Wi-Fi сеть» и «Офлайн» не передают данные на наши серверы.",
                   },
+                  ...(P.localPlay ? LOCAL_PLAY : []),
                   P.purchases && {
                     tr: "<b>Uygulama içi satın almalar.</b> Satın almalar tamamen Apple (App Store) veya Google (Google Play) tarafından işlenir. Ödeme bilgilerinizi hiçbir zaman almayız veya saklamayız; yalnızca içeriği açabilmek için satın alma yapıldığına dair onay alırız.",
                     en: "<b>In-app purchases.</b> Purchases are processed entirely by Apple (App Store) or Google (Google Play). We never receive or store your payment details; we only receive confirmation that a purchase was made so we can unlock content.",
@@ -441,6 +479,10 @@
             tr: "Bir ebeveyn veya vasi, sorular ya da silme istekleri için {email} adresine yazabilir. iOS sürümünde 13 yaşın (veya ülkenizdeki eşdeğer asgari yaşın) altındaki çocuklardan bilerek kişisel bilgi toplamayız.",
             en: "A parent or guardian can email {email} with questions or deletion requests. In the iOS version, we do not knowingly collect personal information from children under 13 (or the equivalent minimum age in your country).",
             ru: "Родители или опекуны могут написать на {email} с вопросами или просьбой удалить данные. В версии для iOS мы сознательно не собираем персональные данные детей младше 13 лет (или иного минимального возраста, установленного в вашей стране).",
+          } : P.teens ? {
+            tr: "Uygulama 13 yaş ve üzeri oyuncular için yapılmıştır. 13 yaşın (veya ülkenizdeki eşdeğer asgari yaşın) altındaki çocuklardan bilerek kişisel bilgi toplamayız. Sorular için {email} adresine yazabilirsiniz.",
+            en: "The App is made for players aged 13 and over. We do not knowingly collect personal information from children under 13 (or the equivalent minimum age in your country). For questions, email {email}.",
+            ru: "Приложение предназначено для игроков от 13 лет. Мы сознательно не собираем персональные данные детей младше 13 лет (или иного минимального возраста, установленного в вашей стране). По вопросам пишите на {email}.",
           } : {
             tr: "Uygulama genel kitleye uygundur. 13 yaşın (veya ülkenizdeki eşdeğer asgari yaşın) altındaki çocuklardan bilerek kişisel bilgi toplamayız. Bir çocuğun bize kişisel bilgi verdiğini düşünüyorsanız lütfen bizimle iletişime geçin; bu bilgileri sileriz.",
             en: "The App is suitable for a general audience. We do not knowingly collect personal information from children under 13 (or the equivalent minimum age in your country). If you believe a child has provided us with personal information, please contact us and we will delete it.",
@@ -464,7 +506,13 @@
                 en: "Unless you delete it, your online account data is stored on our server in Germany (Frankfurt). Server access logs, which include IP addresses, are kept for a limited time for security and are overwritten as new entries arrive.",
                 ru: "Пока вы не удалите аккаунт, его данные хранятся на нашем сервере в Германии (Франкфурт). Журналы доступа к серверу, содержащие IP-адреса, хранятся ограниченное время в целях безопасности и перезаписываются по мере появления новых записей.",
               },
-              anyData
+              P.localPlay
+            ? {
+                tr: "Uygulamayı kaldırdığınızda telefonunuzdaki tüm oyun verileri silinir. Uygulama bu verileri Android yedeklerine eklemez. Oyun bize veri göndermediği için bizde silinecek oyun verisi bulunmaz.",
+                en: "Uninstalling the App deletes all game data on your phone. The App does not include this data in Android backups. Because the game does not send us any data, we hold no game data to delete.",
+                ru: "При удалении Приложения удаляются все игровые данные на вашем телефоне. Приложение не включает их в резервные копии Android. Игра не отправляет нам данные, поэтому у нас нет игровых данных, которые можно было бы удалить.",
+              }
+            : anyData
             ? {
                 tr: "Yerel veriler Uygulamayı kaldırdığınızda silinir. Üçüncü taraf servislerin topladığı veriler, bu servislerin kendi saklama politikalarına göre tutulur. Sizinle ilgili verilerin silinmesini talep etmek için {email} adresine de yazabilirsiniz.",
                 en: "Local data is deleted when you uninstall the App. Data collected by third-party services is kept according to their own retention policies. You can also email {email} to request deletion of any data related to you.",
