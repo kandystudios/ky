@@ -336,4 +336,21 @@ window.KY_PROJECTS = [
       ],
     },
   },
+  {
+    // GİZLİ: ana sayfada ve sitemap'te görünmez; yalnızca /projects/clumsy-movers/privacy/ vardır.
+    // Yayına çıkarken: hidden satırını sil, eksik alanları (visual, tags, summary, features, faq…)
+    // doldur ve ./tools/new-project.sh clumsy-movers çalıştır.
+    slug: "clumsy-movers",
+    name: "Clumsy Movers",
+    hidden: true,
+    status: "soon",
+    platforms: ["android"],
+    stores: { appStore: "", googlePlay: "", web: "" },
+    // ⚠️ GİZLİLİK AYARLARI — Play Console "Veri güvenliği" beyanıyla aynı olmalı.
+    privacy: {
+      localPlay: true,            // Yalnızca aynı Wi-Fi: telefonlar arasında doğrudan, sunucu yok, şifresiz
+      teens: true,                // Hedef kitle 13 yaş ve üstü
+    },
+    updated: "2026-12-30",
+  },
 ];
