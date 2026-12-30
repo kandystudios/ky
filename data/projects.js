@@ -260,9 +260,13 @@ window.KY_PROJECTS = [
     name: "Tombala Party",
     visual: "icon",
     icon: "assets/projects/tombala-party/icon.png",
-    status: "soon",
+    status: "live",
     platforms: ["android", "ios"],
-    stores: { appStore: "", googlePlay: "", web: "" },
+    stores: {
+      appStore: "https://apps.apple.com/app/id6849231749",
+      googlePlay: "https://play.google.com/store/apps/details?id=com.tambolaparty.game&referrer=utm_source%3Dkysite%26utm_medium%3Dwebsite",
+      web: "",
+    },
     // ⚠️ GİZLİLİK AYARLARI — Play Console "Veri güvenliği" ve App Store "App Privacy" beyanıyla aynı olmalı.
     privacy: {
       ads: true,                  // Google AdMob (banner + geçiş + ödüllü reklam)
